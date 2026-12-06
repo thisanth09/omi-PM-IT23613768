@@ -1036,3 +1036,1048 @@ Deal result: Team 1:- 3 tricks; Team 2:- 5 tricks.
 Team 2 receives 1 point because the trump-selecting team won.
 Score: Team 1:- 3 points; Team 2:- 1 points.
 ===== Deal 5 =====
+=== Omi match started ===
+===== Deal 1 =====
+=== Omi match started ===
+===== Deal 1 =====
+Trump selector: Player 1 (You); trump suit: Clubs.
+Deal 1, Trick 1
+CARD PLAYED: Player 1 (You) played A of Clubs.
+CARD PLAYED: Player 2 played 8 of Spades.
+CARD PLAYED: Player 3 (Partner) played 10 of Clubs.
+CARD PLAYED: Player 4 played K of Clubs.
+TEAM 1 WINS THE TRICK!
+Trick 1 completed.
+Deal 1, Trick 2
+CARD PLAYED: Player 1 (You) played Q of Hearts.
+CARD PLAYED: Player 2 played J of Hearts.
+CARD PLAYED: Player 3 (Partner) played K of Hearts.
+CARD PLAYED: Player 4 played 7 of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 2 completed.
+Deal 1, Trick 3
+CARD PLAYED: Player 3 (Partner) played 7 of Spades.
+CARD PLAYED: Player 4 played Q of Spades.
+CARD PLAYED: Player 1 (You) played 7 of Diamonds.
+CARD PLAYED: Player 2 played A of Spades.
+TEAM 2 WINS THE TRICK!
+Trick 3 completed.
+Deal 1, Trick 4
+CARD PLAYED: Player 2 played 9 of Spades.
+CARD PLAYED: Player 3 (Partner) played 10 of Spades.
+CARD PLAYED: Player 4 played K of Spades.
+CARD PLAYED: Player 1 (You) played 10 of Hearts.
+TEAM 2 WINS THE TRICK!
+Trick 4 completed.
+Deal 1, Trick 5
+CARD PLAYED: Player 4 played 8 of Hearts.
+CARD PLAYED: Player 1 (You) played J of Clubs.
+CARD PLAYED: Player 2 played J of Diamonds.
+CARD PLAYED: Player 3 (Partner) played A of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 5 completed.
+Deal 1, Trick 6
+CARD PLAYED: Player 1 (You) played 9 of Clubs.
+CARD PLAYED: Player 2 played J of Spades.
+CARD PLAYED: Player 3 (Partner) played Q of Clubs.
+CARD PLAYED: Player 4 played 9 of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 6 completed.
+Deal 1, Trick 7
+CARD PLAYED: Player 3 (Partner) played 8 of Diamonds.
+CARD PLAYED: Player 4 played 10 of Diamonds.
+CARD PLAYED: Player 1 (You) played 8 of Clubs.
+CARD PLAYED: Player 2 played K of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 7 completed.
+Deal 1, Trick 8
+CARD PLAYED: Player 1 (You) played 7 of Clubs.
+CARD PLAYED: Player 2 played A of Diamonds.
+CARD PLAYED: Player 3 (Partner) played 9 of Diamonds.
+CARD PLAYED: Player 4 played Q of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 8 completed.
+Deal result: Team 1:- 6 tricks; Team 2:- 2 tricks.
+Team 1 receives 1 point because the trump-selecting team won.
+Score: Team 1:- 1 points; Team 2:- 0 points.
+===== Deal 2 =====
+Trump selector: Player 2; trump suit: Clubs.
+Deal 2, Trick 1
+CARD PLAYED: Player 2 played 7 of Clubs.
+CARD PLAYED: Player 3 (Partner) played J of Clubs.
+CARD PLAYED: Player 4 played 7 of Spades.
+CARD PLAYED: Player 1 (You) played Q of Clubs.
+TEAM 1 WINS THE TRICK!
+Trick 1 completed.
+Deal 2, Trick 2
+CARD PLAYED: Player 1 (You) played A of Hearts.
+CARD PLAYED: Player 2 played K of Hearts.
+CARD PLAYED: Player 3 (Partner) played 8 of Hearts.
+CARD PLAYED: Player 4 played 9 of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 2 completed.
+Deal 2, Trick 3
+CARD PLAYED: Player 1 (You) played A of Diamonds.
+CARD PLAYED: Player 2 played 7 of Diamonds.
+CARD PLAYED: Player 3 (Partner) played K of Diamonds.
+CARD PLAYED: Player 4 played 9 of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 3 completed.
+Deal 2, Trick 4
+CARD PLAYED: Player 1 (You) played K of Spades.
+CARD PLAYED: Player 2 played 10 of Spades.
+CARD PLAYED: Player 3 (Partner) played 8 of Spades.
+CARD PLAYED: Player 4 played A of Spades.
+TEAM 2 WINS THE TRICK!
+Trick 4 completed.
+Deal 2, Trick 5
+CARD PLAYED: Player 4 played 9 of Spades.
+CARD PLAYED: Player 1 (You) played 10 of Hearts.
+CARD PLAYED: Player 2 played 8 of Clubs.
+CARD PLAYED: Player 3 (Partner) played Q of Spades.
+TEAM 2 WINS THE TRICK!
+Trick 5 completed.
+Deal 2, Trick 6
+CARD PLAYED: Player 2 played 9 of Clubs.
+CARD PLAYED: Player 3 (Partner) played K of Clubs.
+CARD PLAYED: Player 4 played 10 of Diamonds.
+CARD PLAYED: Player 1 (You) played 8 of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 6 completed.
+Deal 2, Trick 7
+CARD PLAYED: Player 3 (Partner) played Q of Hearts.
+CARD PLAYED: Player 4 played J of Diamonds.
+CARD PLAYED: Player 1 (You) played J of Hearts.
+CARD PLAYED: Player 2 played 10 of Clubs.
+TEAM 2 WINS THE TRICK!
+Trick 7 completed.
+Deal 2, Trick 8
+CARD PLAYED: Player 2 played Q of Diamonds.
+CARD PLAYED: Player 3 (Partner) played A of Clubs.
+CARD PLAYED: Player 4 played J of Spades.
+CARD PLAYED: Player 1 (You) played 7 of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 8 completed.
+Deal result: Team 1:- 5 tricks; Team 2:- 3 tricks.
+Team 1 receives 2 points because the trump-selecting team lost the deal.
+Score: Team 1:- 3 points; Team 2:- 0 points.
+===== Deal 3 =====
+Trump selector: Player 3 (Partner); trump suit: Spades.
+Deal 3, Trick 1
+CARD PLAYED: Player 3 (Partner) played 7 of Diamonds.
+CARD PLAYED: Player 4 played 8 of Diamonds.
+CARD PLAYED: Player 1 (You) played J of Diamonds.
+CARD PLAYED: Player 2 played Q of Diamonds.
+TEAM 2 WINS THE TRICK!
+Trick 1 completed.
+Deal 3, Trick 2
+CARD PLAYED: Player 2 played 7 of Clubs.
+CARD PLAYED: Player 3 (Partner) played 7 of Spades.
+CARD PLAYED: Player 4 played 8 of Clubs.
+CARD PLAYED: Player 1 (You) played Q of Clubs.
+TEAM 1 WINS THE TRICK!
+Trick 2 completed.
+Deal 3, Trick 3
+CARD PLAYED: Player 3 (Partner) played 7 of Hearts.
+CARD PLAYED: Player 4 played 8 of Hearts.
+CARD PLAYED: Player 1 (You) played K of Hearts.
+CARD PLAYED: Player 2 played 9 of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 3 completed.
+Deal 3, Trick 4
+CARD PLAYED: Player 1 (You) played J of Hearts.
+CARD PLAYED: Player 2 played Q of Spades.
+CARD PLAYED: Player 3 (Partner) played 10 of Hearts.
+CARD PLAYED: Player 4 played Q of Hearts.
+TEAM 2 WINS THE TRICK!
+Trick 4 completed.
+Deal 3, Trick 5
+CARD PLAYED: Player 2 played 9 of Clubs.
+CARD PLAYED: Player 3 (Partner) played A of Spades.
+CARD PLAYED: Player 4 played J of Clubs.
+CARD PLAYED: Player 1 (You) played K of Clubs.
+TEAM 1 WINS THE TRICK!
+Trick 5 completed.
+Deal 3, Trick 6
+CARD PLAYED: Player 3 (Partner) played 9 of Diamonds.
+CARD PLAYED: Player 4 played 8 of Spades.
+CARD PLAYED: Player 1 (You) played J of Spades.
+CARD PLAYED: Player 2 played K of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 6 completed.
+Deal 3, Trick 7
+CARD PLAYED: Player 1 (You) played 9 of Spades.
+CARD PLAYED: Player 2 played K of Spades.
+CARD PLAYED: Player 3 (Partner) played 10 of Diamonds.
+CARD PLAYED: Player 4 played A of Clubs.
+TEAM 2 WINS THE TRICK!
+Trick 7 completed.
+Deal 3, Trick 8
+CARD PLAYED: Player 2 played 10 of Clubs.
+CARD PLAYED: Player 3 (Partner) played A of Diamonds.
+CARD PLAYED: Player 4 played A of Hearts.
+CARD PLAYED: Player 1 (You) played 10 of Spades.
+TEAM 1 WINS THE TRICK!
+Trick 8 completed.
+Deal result: Team 1:- 5 tricks; Team 2:- 3 tricks.
+Team 1 receives 1 point because the trump-selecting team won.
+Score: Team 1:- 4 points; Team 2:- 0 points.
+===== Deal 4 =====
+Trump selector: Player 4; trump suit: Clubs.
+Deal 4, Trick 1
+CARD PLAYED: Player 4 played 7 of Diamonds.
+CARD PLAYED: Player 1 (You) played A of Diamonds.
+CARD PLAYED: Player 2 played J of Diamonds.
+CARD PLAYED: Player 3 (Partner) played 10 of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 1 completed.
+Deal 4, Trick 2
+CARD PLAYED: Player 1 (You) played A of Spades.
+CARD PLAYED: Player 2 played J of Spades.
+CARD PLAYED: Player 3 (Partner) played 7 of Spades.
+CARD PLAYED: Player 4 played 8 of Spades.
+TEAM 1 WINS THE TRICK!
+Trick 2 completed.
+Deal 4, Trick 3
+CARD PLAYED: Player 1 (You) played A of Hearts.
+CARD PLAYED: Player 2 played 7 of Hearts.
+CARD PLAYED: Player 3 (Partner) played 9 of Hearts.
+CARD PLAYED: Player 4 played J of Clubs.
+TEAM 2 WINS THE TRICK!
+Trick 3 completed.
+Deal 4, Trick 4
+CARD PLAYED: Player 4 played 9 of Diamonds.
+CARD PLAYED: Player 1 (You) played 8 of Diamonds.
+CARD PLAYED: Player 2 played 8 of Clubs.
+CARD PLAYED: Player 3 (Partner) played K of Clubs.
+TEAM 1 WINS THE TRICK!
+Trick 4 completed.
+Deal 4, Trick 5
+CARD PLAYED: Player 3 (Partner) played 7 of Clubs.
+CARD PLAYED: Player 4 played Q of Clubs.
+CARD PLAYED: Player 1 (You) played 10 of Clubs.
+CARD PLAYED: Player 2 played A of Clubs.
+TEAM 2 WINS THE TRICK!
+Trick 5 completed.
+Deal 4, Trick 6
+CARD PLAYED: Player 2 played 8 of Hearts.
+CARD PLAYED: Player 3 (Partner) played Q of Hearts.
+CARD PLAYED: Player 4 played Q of Diamonds.
+CARD PLAYED: Player 1 (You) played K of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 6 completed.
+Deal 4, Trick 7
+CARD PLAYED: Player 1 (You) played K of Spades.
+CARD PLAYED: Player 2 played 10 of Hearts.
+CARD PLAYED: Player 3 (Partner) played 9 of Spades.
+CARD PLAYED: Player 4 played Q of Spades.
+TEAM 1 WINS THE TRICK!
+Trick 7 completed.
+Deal 4, Trick 8
+CARD PLAYED: Player 1 (You) played 9 of Clubs.
+CARD PLAYED: Player 2 played J of Hearts.
+CARD PLAYED: Player 3 (Partner) played 10 of Spades.
+CARD PLAYED: Player 4 played K of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 8 completed.
+Deal result: Team 1:- 6 tricks; Team 2:- 2 tricks.
+Team 1 receives 2 points because the trump-selecting team lost the deal.
+Score: Team 1:- 6 points; Team 2:- 0 points.
+===== Deal 5 =====
+Trump selector: Player 1 (You); trump suit: Hearts.
+Deal 5, Trick 1
+CARD PLAYED: Player 1 (You) played A of Spades.
+CARD PLAYED: Player 2 played 8 of Spades.
+CARD PLAYED: Player 3 (Partner) played 9 of Spades.
+CARD PLAYED: Player 4 played 9 of Hearts.
+TEAM 2 WINS THE TRICK!
+Trick 1 completed.
+Deal 5, Trick 2
+CARD PLAYED: Player 4 played 7 of Clubs.
+CARD PLAYED: Player 1 (You) played A of Clubs.
+CARD PLAYED: Player 2 played 10 of Clubs.
+CARD PLAYED: Player 3 (Partner) played Q of Clubs.
+TEAM 1 WINS THE TRICK!
+Trick 2 completed.
+Deal 5, Trick 3
+CARD PLAYED: Player 1 (You) played 7 of Spades.
+CARD PLAYED: Player 2 played J of Spades.
+CARD PLAYED: Player 3 (Partner) played Q of Spades.
+CARD PLAYED: Player 4 played A of Hearts.
+TEAM 2 WINS THE TRICK!
+Trick 3 completed.
+Deal 5, Trick 4
+CARD PLAYED: Player 4 played 8 of Clubs.
+CARD PLAYED: Player 1 (You) played K of Diamonds.
+CARD PLAYED: Player 2 played K of Clubs.
+CARD PLAYED: Player 3 (Partner) played 8 of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 4 completed.
+Deal 5, Trick 5
+CARD PLAYED: Player 3 (Partner) played 9 of Diamonds.
+CARD PLAYED: Player 4 played Q of Diamonds.
+CARD PLAYED: Player 1 (You) played 10 of Diamonds.
+CARD PLAYED: Player 2 played A of Diamonds.
+TEAM 2 WINS THE TRICK!
+Trick 5 completed.
+Deal 5, Trick 6
+CARD PLAYED: Player 2 played 7 of Diamonds.
+CARD PLAYED: Player 3 (Partner) played J of Diamonds.
+CARD PLAYED: Player 4 played 8 of Diamonds.
+CARD PLAYED: Player 1 (You) played K of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 6 completed.
+Deal 5, Trick 7
+CARD PLAYED: Player 1 (You) played 7 of Hearts.
+CARD PLAYED: Player 2 played Q of Hearts.
+CARD PLAYED: Player 3 (Partner) played 10 of Hearts.
+CARD PLAYED: Player 4 played 9 of Clubs.
+TEAM 2 WINS THE TRICK!
+Trick 7 completed.
+Deal 5, Trick 8
+CARD PLAYED: Player 2 played K of Spades.
+CARD PLAYED: Player 3 (Partner) played 10 of Spades.
+CARD PLAYED: Player 4 played J of Clubs.
+CARD PLAYED: Player 1 (You) played J of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 8 completed.
+Deal result: Team 1:- 4 tricks; Team 2:- 4 tricks.
+The deal is a draw. Next deal is a special 2-point deal.
+Score: Team 1:- 6 points; Team 2:- 0 points.
+===== Deal 6 =====
+Special deal: winning team receives 2 points.
+Trump selector: Player 2; trump suit: Spades.
+Deal 6, Trick 1
+CARD PLAYED: Player 2 played 7 of Spades.
+CARD PLAYED: Player 3 (Partner) played Q of Spades.
+CARD PLAYED: Player 4 played 9 of Spades.
+CARD PLAYED: Player 1 (You) played A of Spades.
+TEAM 1 WINS THE TRICK!
+Trick 1 completed.
+Deal 6, Trick 2
+CARD PLAYED: Player 1 (You) played 10 of Spades.
+CARD PLAYED: Player 2 played K of Spades.
+CARD PLAYED: Player 3 (Partner) played 7 of Hearts.
+CARD PLAYED: Player 4 played J of Spades.
+TEAM 2 WINS THE TRICK!
+Trick 2 completed.
+Deal 6, Trick 3
+CARD PLAYED: Player 2 played 8 of Spades.
+CARD PLAYED: Player 3 (Partner) played 8 of Clubs.
+CARD PLAYED: Player 4 played 7 of Diamonds.
+CARD PLAYED: Player 1 (You) played A of Clubs.
+TEAM 2 WINS THE TRICK!
+Trick 3 completed.
+Deal 6, Trick 4
+CARD PLAYED: Player 2 played 8 of Diamonds.
+CARD PLAYED: Player 3 (Partner) played 10 of Diamonds.
+CARD PLAYED: Player 4 played J of Diamonds.
+CARD PLAYED: Player 1 (You) played Q of Clubs.
+TEAM 2 WINS THE TRICK!
+Trick 4 completed.
+Deal 6, Trick 5
+CARD PLAYED: Player 4 played 8 of Hearts.
+CARD PLAYED: Player 1 (You) played 9 of Clubs.
+CARD PLAYED: Player 2 played 9 of Hearts.
+CARD PLAYED: Player 3 (Partner) played J of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 5 completed.
+Deal 6, Trick 6
+CARD PLAYED: Player 3 (Partner) played Q of Diamonds.
+CARD PLAYED: Player 4 played 10 of Hearts.
+CARD PLAYED: Player 1 (You) played J of Clubs.
+CARD PLAYED: Player 2 played K of Diamonds.
+TEAM 2 WINS THE TRICK!
+Trick 6 completed.
+Deal 6, Trick 7
+CARD PLAYED: Player 2 played 9 of Diamonds.
+CARD PLAYED: Player 3 (Partner) played A of Diamonds.
+CARD PLAYED: Player 4 played 10 of Clubs.
+CARD PLAYED: Player 1 (You) played K of Clubs.
+TEAM 1 WINS THE TRICK!
+Trick 7 completed.
+Deal 6, Trick 8
+CARD PLAYED: Player 3 (Partner) played K of Hearts.
+CARD PLAYED: Player 4 played Q of Hearts.
+CARD PLAYED: Player 1 (You) played 7 of Clubs.
+CARD PLAYED: Player 2 played A of Hearts.
+TEAM 2 WINS THE TRICK!
+Trick 8 completed.
+Deal result: Team 1:- 3 tricks; Team 2:- 5 tricks.
+Team 2 receives 2 points in the special deal.
+Score: Team 1:- 6 points; Team 2:- 2 points.
+===== Deal 7 =====
+Trump selector: Player 3 (Partner); trump suit: Spades.
+Deal 7, Trick 1
+CARD PLAYED: Player 3 (Partner) played 7 of Clubs.
+CARD PLAYED: Player 4 played Q of Clubs.
+CARD PLAYED: Player 1 (You) played 8 of Clubs.
+CARD PLAYED: Player 2 played K of Clubs.
+TEAM 2 WINS THE TRICK!
+Trick 1 completed.
+Deal 7, Trick 2
+CARD PLAYED: Player 2 played 7 of Hearts.
+CARD PLAYED: Player 3 (Partner) played 9 of Spades.
+CARD PLAYED: Player 4 played 8 of Hearts.
+CARD PLAYED: Player 1 (You) played A of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 2 completed.
+Deal 7, Trick 3
+CARD PLAYED: Player 3 (Partner) played 7 of Diamonds.
+CARD PLAYED: Player 4 played 9 of Diamonds.
+CARD PLAYED: Player 1 (You) played 8 of Spades.
+CARD PLAYED: Player 2 played 8 of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 3 completed.
+Deal 7, Trick 4
+CARD PLAYED: Player 1 (You) played K of Hearts.
+CARD PLAYED: Player 2 played 9 of Hearts.
+CARD PLAYED: Player 3 (Partner) played 9 of Clubs.
+CARD PLAYED: Player 4 played 10 of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 4 completed.
+Deal 7, Trick 5
+CARD PLAYED: Player 1 (You) played K of Spades.
+CARD PLAYED: Player 2 played 10 of Clubs.
+CARD PLAYED: Player 3 (Partner) played J of Spades.
+CARD PLAYED: Player 4 played 10 of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 5 completed.
+Deal 7, Trick 6
+CARD PLAYED: Player 1 (You) played 10 of Spades.
+CARD PLAYED: Player 2 played Q of Diamonds.
+CARD PLAYED: Player 3 (Partner) played Q of Spades.
+CARD PLAYED: Player 4 played J of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 6 completed.
+Deal 7, Trick 7
+CARD PLAYED: Player 3 (Partner) played J of Clubs.
+CARD PLAYED: Player 4 played Q of Hearts.
+CARD PLAYED: Player 1 (You) played A of Spades.
+CARD PLAYED: Player 2 played A of Clubs.
+TEAM 1 WINS THE TRICK!
+Trick 7 completed.
+Deal 7, Trick 8
+CARD PLAYED: Player 1 (You) played 7 of Spades.
+CARD PLAYED: Player 2 played K of Diamonds.
+CARD PLAYED: Player 3 (Partner) played J of Diamonds.
+CARD PLAYED: Player 4 played A of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 8 completed.
+Deal result: Team 1:- 7 tricks; Team 2:- 1 tricks.
+Team 1 receives 1 point because the trump-selecting team won.
+Score: Team 1:- 7 points; Team 2:- 2 points.
+===== Deal 8 =====
+Trump selector: Player 4; trump suit: Clubs.
+Deal 8, Trick 1
+CARD PLAYED: Player 4 played 8 of Diamonds.
+CARD PLAYED: Player 1 (You) played 10 of Diamonds.
+CARD PLAYED: Player 2 played Q of Diamonds.
+CARD PLAYED: Player 3 (Partner) played J of Diamonds.
+TEAM 2 WINS THE TRICK!
+Trick 1 completed.
+Deal 8, Trick 2
+CARD PLAYED: Player 2 played 7 of Clubs.
+CARD PLAYED: Player 3 (Partner) played 9 of Clubs.
+CARD PLAYED: Player 4 played 10 of Clubs.
+CARD PLAYED: Player 1 (You) played K of Clubs.
+TEAM 1 WINS THE TRICK!
+Trick 2 completed.
+Deal 8, Trick 3
+CARD PLAYED: Player 1 (You) played Q of Clubs.
+CARD PLAYED: Player 2 played 8 of Clubs.
+CARD PLAYED: Player 3 (Partner) played J of Clubs.
+CARD PLAYED: Player 4 played A of Clubs.
+TEAM 2 WINS THE TRICK!
+Trick 3 completed.
+Deal 8, Trick 4
+CARD PLAYED: Player 4 played 8 of Spades.
+CARD PLAYED: Player 1 (You) played 10 of Spades.
+CARD PLAYED: Player 2 played J of Spades.
+CARD PLAYED: Player 3 (Partner) played 7 of Spades.
+TEAM 2 WINS THE TRICK!
+Trick 4 completed.
+Deal 8, Trick 5
+CARD PLAYED: Player 2 played 8 of Hearts.
+CARD PLAYED: Player 3 (Partner) played K of Hearts.
+CARD PLAYED: Player 4 played 9 of Hearts.
+CARD PLAYED: Player 1 (You) played 10 of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 5 completed.
+Deal 8, Trick 6
+CARD PLAYED: Player 3 (Partner) played 7 of Hearts.
+CARD PLAYED: Player 4 played Q of Hearts.
+CARD PLAYED: Player 1 (You) played J of Hearts.
+CARD PLAYED: Player 2 played K of Spades.
+TEAM 2 WINS THE TRICK!
+Trick 6 completed.
+Deal 8, Trick 7
+CARD PLAYED: Player 4 played Q of Spades.
+CARD PLAYED: Player 1 (You) played 9 of Diamonds.
+CARD PLAYED: Player 2 played A of Spades.
+CARD PLAYED: Player 3 (Partner) played 9 of Spades.
+TEAM 2 WINS THE TRICK!
+Trick 7 completed.
+Deal 8, Trick 8
+CARD PLAYED: Player 2 played A of Diamonds.
+CARD PLAYED: Player 3 (Partner) played A of Hearts.
+CARD PLAYED: Player 4 played K of Diamonds.
+CARD PLAYED: Player 1 (You) played 7 of Diamonds.
+TEAM 2 WINS THE TRICK!
+Trick 8 completed.
+Deal result: Team 1:- 2 tricks; Team 2:- 6 tricks.
+Team 2 receives 1 point because the trump-selecting team won.
+Score: Team 1:- 7 points; Team 2:- 3 points.
+===== Deal 9 =====
+Trump selector: Player 1 (You); trump suit: Clubs.
+Deal 9, Trick 1
+CARD PLAYED: Player 1 (You) played A of Spades.
+CARD PLAYED: Player 2 played 9 of Spades.
+CARD PLAYED: Player 3 (Partner) played J of Spades.
+CARD PLAYED: Player 4 played 7 of Spades.
+TEAM 1 WINS THE TRICK!
+Trick 1 completed.
+Deal 9, Trick 2
+CARD PLAYED: Player 1 (You) played K of Spades.
+CARD PLAYED: Player 2 played 10 of Spades.
+CARD PLAYED: Player 3 (Partner) played Q of Spades.
+CARD PLAYED: Player 4 played 8 of Spades.
+TEAM 1 WINS THE TRICK!
+Trick 2 completed.
+Deal 9, Trick 3
+CARD PLAYED: Player 1 (You) played K of Hearts.
+CARD PLAYED: Player 2 played Q of Hearts.
+CARD PLAYED: Player 3 (Partner) played J of Hearts.
+CARD PLAYED: Player 4 played 8 of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 3 completed.
+Deal 9, Trick 4
+CARD PLAYED: Player 1 (You) played 10 of Hearts.
+CARD PLAYED: Player 2 played 9 of Clubs.
+CARD PLAYED: Player 3 (Partner) played A of Hearts.
+CARD PLAYED: Player 4 played 10 of Clubs.
+TEAM 2 WINS THE TRICK!
+Trick 4 completed.
+Deal 9, Trick 5
+CARD PLAYED: Player 4 played 7 of Clubs.
+CARD PLAYED: Player 1 (You) played 10 of Diamonds.
+CARD PLAYED: Player 2 played Q of Clubs.
+CARD PLAYED: Player 3 (Partner) played K of Clubs.
+TEAM 1 WINS THE TRICK!
+Trick 5 completed.
+Deal 9, Trick 6
+CARD PLAYED: Player 3 (Partner) played 8 of Clubs.
+CARD PLAYED: Player 4 played A of Clubs.
+CARD PLAYED: Player 1 (You) played 9 of Diamonds.
+CARD PLAYED: Player 2 played 7 of Diamonds.
+TEAM 2 WINS THE TRICK!
+Trick 6 completed.
+Deal 9, Trick 7
+CARD PLAYED: Player 4 played J of Diamonds.
+CARD PLAYED: Player 1 (You) played 9 of Hearts.
+CARD PLAYED: Player 2 played K of Diamonds.
+CARD PLAYED: Player 3 (Partner) played 8 of Diamonds.
+TEAM 2 WINS THE TRICK!
+Trick 7 completed.
+Deal 9, Trick 8
+CARD PLAYED: Player 2 played A of Diamonds.
+CARD PLAYED: Player 3 (Partner) played J of Clubs.
+CARD PLAYED: Player 4 played Q of Diamonds.
+CARD PLAYED: Player 1 (You) played 7 of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 8 completed.
+Deal result: Team 1:- 5 tricks; Team 2:- 3 tricks.
+Team 1 receives 1 point because the trump-selecting team won.
+Score: Team 1:- 8 points; Team 2:- 3 points.
+===== Deal 10 =====
+Trump selector: Player 2; trump suit: Spades.
+Deal 10, Trick 1
+CARD PLAYED: Player 2 played 7 of Diamonds.
+CARD PLAYED: Player 3 (Partner) played Q of Diamonds.
+CARD PLAYED: Player 4 played K of Diamonds.
+CARD PLAYED: Player 1 (You) played 9 of Diamonds.
+TEAM 2 WINS THE TRICK!
+Trick 1 completed.
+Deal 10, Trick 2
+CARD PLAYED: Player 4 played 7 of Clubs.
+CARD PLAYED: Player 1 (You) played 10 of Clubs.
+CARD PLAYED: Player 2 played Q of Clubs.
+CARD PLAYED: Player 3 (Partner) played K of Clubs.
+TEAM 1 WINS THE TRICK!
+Trick 2 completed.
+Deal 10, Trick 3
+CARD PLAYED: Player 3 (Partner) played 7 of Hearts.
+CARD PLAYED: Player 4 played J of Hearts.
+CARD PLAYED: Player 1 (You) played A of Spades.
+CARD PLAYED: Player 2 played 9 of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 3 completed.
+Deal 10, Trick 4
+CARD PLAYED: Player 1 (You) played K of Spades.
+CARD PLAYED: Player 2 played 7 of Spades.
+CARD PLAYED: Player 3 (Partner) played 8 of Hearts.
+CARD PLAYED: Player 4 played 8 of Spades.
+TEAM 1 WINS THE TRICK!
+Trick 4 completed.
+Deal 10, Trick 5
+CARD PLAYED: Player 1 (You) played 10 of Diamonds.
+CARD PLAYED: Player 2 played 9 of Spades.
+CARD PLAYED: Player 3 (Partner) played A of Diamonds.
+CARD PLAYED: Player 4 played 8 of Diamonds.
+TEAM 2 WINS THE TRICK!
+Trick 5 completed.
+Deal 10, Trick 6
+CARD PLAYED: Player 2 played J of Spades.
+CARD PLAYED: Player 3 (Partner) played 10 of Hearts.
+CARD PLAYED: Player 4 played Q of Spades.
+CARD PLAYED: Player 1 (You) played J of Diamonds.
+TEAM 2 WINS THE TRICK!
+Trick 6 completed.
+Deal 10, Trick 7
+CARD PLAYED: Player 4 played 10 of Spades.
+CARD PLAYED: Player 1 (You) played 8 of Clubs.
+CARD PLAYED: Player 2 played Q of Hearts.
+CARD PLAYED: Player 3 (Partner) played K of Hearts.
+TEAM 2 WINS THE TRICK!
+Trick 7 completed.
+Deal 10, Trick 8
+CARD PLAYED: Player 4 played J of Clubs.
+CARD PLAYED: Player 1 (You) played 9 of Clubs.
+CARD PLAYED: Player 2 played A of Clubs.
+CARD PLAYED: Player 3 (Partner) played A of Hearts.
+TEAM 2 WINS THE TRICK!
+Trick 8 completed.
+Deal result: Team 1:- 3 tricks; Team 2:- 5 tricks.
+Team 2 receives 1 point because the trump-selecting team won.
+Score: Team 1:- 8 points; Team 2:- 4 points.
+===== Deal 11 =====
+Trump selector: Player 3 (Partner); trump suit: Hearts.
+Deal 11, Trick 1
+CARD PLAYED: Player 3 (Partner) played 7 of Clubs.
+CARD PLAYED: Player 4 played 8 of Clubs.
+CARD PLAYED: Player 1 (You) played A of Clubs.
+CARD PLAYED: Player 2 played 7 of Hearts.
+TEAM 2 WINS THE TRICK!
+Trick 1 completed.
+Deal 11, Trick 2
+CARD PLAYED: Player 2 played 7 of Spades.
+CARD PLAYED: Player 3 (Partner) played J of Spades.
+CARD PLAYED: Player 4 played 9 of Spades.
+CARD PLAYED: Player 1 (You) played K of Spades.
+TEAM 1 WINS THE TRICK!
+Trick 2 completed.
+Deal 11, Trick 3
+CARD PLAYED: Player 1 (You) played K of Diamonds.
+CARD PLAYED: Player 2 played 9 of Diamonds.
+CARD PLAYED: Player 3 (Partner) played A of Diamonds.
+CARD PLAYED: Player 4 played 7 of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 3 completed.
+Deal 11, Trick 4
+CARD PLAYED: Player 3 (Partner) played Q of Spades.
+CARD PLAYED: Player 4 played 10 of Spades.
+CARD PLAYED: Player 1 (You) played J of Hearts.
+CARD PLAYED: Player 2 played 8 of Spades.
+TEAM 1 WINS THE TRICK!
+Trick 4 completed.
+Deal 11, Trick 5
+CARD PLAYED: Player 1 (You) played J of Clubs.
+CARD PLAYED: Player 2 played A of Hearts.
+CARD PLAYED: Player 3 (Partner) played Q of Clubs.
+CARD PLAYED: Player 4 played 9 of Clubs.
+TEAM 2 WINS THE TRICK!
+Trick 5 completed.
+Deal 11, Trick 6
+CARD PLAYED: Player 2 played J of Diamonds.
+CARD PLAYED: Player 3 (Partner) played Q of Hearts.
+CARD PLAYED: Player 4 played 8 of Diamonds.
+CARD PLAYED: Player 1 (You) played 10 of Clubs.
+TEAM 1 WINS THE TRICK!
+Trick 6 completed.
+Deal 11, Trick 7
+CARD PLAYED: Player 3 (Partner) played K of Hearts.
+CARD PLAYED: Player 4 played 8 of Hearts.
+CARD PLAYED: Player 1 (You) played 10 of Hearts.
+CARD PLAYED: Player 2 played Q of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 7 completed.
+Deal 11, Trick 8
+CARD PLAYED: Player 3 (Partner) played K of Clubs.
+CARD PLAYED: Player 4 played 10 of Diamonds.
+CARD PLAYED: Player 1 (You) played 9 of Hearts.
+CARD PLAYED: Player 2 played A of Spades.
+TEAM 1 WINS THE TRICK!
+Trick 8 completed.
+Deal result: Team 1:- 6 tricks; Team 2:- 2 tricks.
+Team 1 receives 1 point because the trump-selecting team won.
+Score: Team 1:- 9 points; Team 2:- 4 points.
+===== Deal 12 =====
+Trump selector: Player 4; trump suit: Clubs.
+Deal 12, Trick 1
+CARD PLAYED: Player 4 played 7 of Clubs.
+CARD PLAYED: Player 1 (You) played K of Spades.
+CARD PLAYED: Player 2 played Q of Clubs.
+CARD PLAYED: Player 3 (Partner) played 8 of Clubs.
+TEAM 2 WINS THE TRICK!
+Trick 1 completed.
+Deal 12, Trick 2
+CARD PLAYED: Player 2 played 7 of Diamonds.
+CARD PLAYED: Player 3 (Partner) played 9 of Diamonds.
+CARD PLAYED: Player 4 played 8 of Diamonds.
+CARD PLAYED: Player 1 (You) played A of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 2 completed.
+Deal 12, Trick 3
+CARD PLAYED: Player 1 (You) played J of Diamonds.
+CARD PLAYED: Player 2 played Q of Diamonds.
+CARD PLAYED: Player 3 (Partner) played 10 of Clubs.
+CARD PLAYED: Player 4 played A of Clubs.
+TEAM 2 WINS THE TRICK!
+Trick 3 completed.
+Deal 12, Trick 4
+CARD PLAYED: Player 4 played 9 of Hearts.
+CARD PLAYED: Player 1 (You) played A of Hearts.
+CARD PLAYED: Player 2 played 7 of Hearts.
+CARD PLAYED: Player 3 (Partner) played 8 of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 4 completed.
+Deal 12, Trick 5
+CARD PLAYED: Player 1 (You) played 10 of Spades.
+CARD PLAYED: Player 2 played K of Clubs.
+CARD PLAYED: Player 3 (Partner) played 9 of Spades.
+CARD PLAYED: Player 4 played Q of Spades.
+TEAM 2 WINS THE TRICK!
+Trick 5 completed.
+Deal 12, Trick 6
+CARD PLAYED: Player 2 played 10 of Diamonds.
+CARD PLAYED: Player 3 (Partner) played J of Clubs.
+CARD PLAYED: Player 4 played 9 of Clubs.
+CARD PLAYED: Player 1 (You) played 7 of Spades.
+TEAM 1 WINS THE TRICK!
+Trick 6 completed.
+Deal 12, Trick 7
+CARD PLAYED: Player 3 (Partner) played Q of Hearts.
+CARD PLAYED: Player 4 played 10 of Hearts.
+CARD PLAYED: Player 1 (You) played 8 of Spades.
+CARD PLAYED: Player 2 played K of Hearts.
+TEAM 2 WINS THE TRICK!
+Trick 7 completed.
+Deal 12, Trick 8
+CARD PLAYED: Player 2 played K of Diamonds.
+CARD PLAYED: Player 3 (Partner) played A of Spades.
+CARD PLAYED: Player 4 played J of Hearts.
+CARD PLAYED: Player 1 (You) played J of Spades.
+TEAM 2 WINS THE TRICK!
+Trick 8 completed.
+Deal result: Team 1:- 3 tricks; Team 2:- 5 tricks.
+Team 2 receives 1 point because the trump-selecting team won.
+Score: Team 1:- 9 points; Team 2:- 5 points.
+===== Deal 13 =====
+Trump selector: Player 1 (You); trump suit: Diamonds.
+Deal 13, Trick 1
+CARD PLAYED: Player 1 (You) played K of Hearts.
+CARD PLAYED: Player 2 played 10 of Hearts.
+CARD PLAYED: Player 3 (Partner) played 8 of Hearts.
+CARD PLAYED: Player 4 played Q of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 1 completed.
+Deal 13, Trick 2
+CARD PLAYED: Player 1 (You) played K of Spades.
+CARD PLAYED: Player 2 played 8 of Spades.
+CARD PLAYED: Player 3 (Partner) played A of Spades.
+CARD PLAYED: Player 4 played 9 of Spades.
+TEAM 1 WINS THE TRICK!
+Trick 2 completed.
+Deal 13, Trick 3
+CARD PLAYED: Player 3 (Partner) played 9 of Hearts.
+CARD PLAYED: Player 4 played 9 of Diamonds.
+CARD PLAYED: Player 1 (You) played 7 of Hearts.
+CARD PLAYED: Player 2 played 10 of Diamonds.
+TEAM 2 WINS THE TRICK!
+Trick 3 completed.
+Deal 13, Trick 4
+CARD PLAYED: Player 2 played J of Diamonds.
+CARD PLAYED: Player 3 (Partner) played K of Diamonds.
+CARD PLAYED: Player 4 played 7 of Clubs.
+CARD PLAYED: Player 1 (You) played 7 of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 4 completed.
+Deal 13, Trick 5
+CARD PLAYED: Player 3 (Partner) played 10 of Clubs.
+CARD PLAYED: Player 4 played J of Clubs.
+CARD PLAYED: Player 1 (You) played 9 of Clubs.
+CARD PLAYED: Player 2 played Q of Diamonds.
+TEAM 2 WINS THE TRICK!
+Trick 5 completed.
+Deal 13, Trick 6
+CARD PLAYED: Player 2 played J of Spades.
+CARD PLAYED: Player 3 (Partner) played J of Hearts.
+CARD PLAYED: Player 4 played 10 of Spades.
+CARD PLAYED: Player 1 (You) played 7 of Spades.
+TEAM 2 WINS THE TRICK!
+Trick 6 completed.
+Deal 13, Trick 7
+CARD PLAYED: Player 2 played Q of Spades.
+CARD PLAYED: Player 3 (Partner) played K of Clubs.
+CARD PLAYED: Player 4 played Q of Clubs.
+CARD PLAYED: Player 1 (You) played 8 of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 7 completed.
+Deal 13, Trick 8
+CARD PLAYED: Player 1 (You) played 8 of Clubs.
+CARD PLAYED: Player 2 played A of Diamonds.
+CARD PLAYED: Player 3 (Partner) played A of Hearts.
+CARD PLAYED: Player 4 played A of Clubs.
+TEAM 2 WINS THE TRICK!
+Trick 8 completed.
+Deal result: Team 1:- 4 tricks; Team 2:- 4 tricks.
+The deal is a draw. Next deal is a special 2-point deal.
+Score: Team 1:- 9 points; Team 2:- 5 points.
+===== Deal 14 =====
+Special deal: winning team receives 2 points.
+Trump selector: Player 2; trump suit: Clubs.
+Deal 14, Trick 1
+CARD PLAYED: Player 2 played 7 of Diamonds.
+CARD PLAYED: Player 3 (Partner) played 8 of Diamonds.
+CARD PLAYED: Player 4 played A of Diamonds.
+CARD PLAYED: Player 1 (You) played 9 of Diamonds.
+TEAM 2 WINS THE TRICK!
+Trick 1 completed.
+Deal 14, Trick 2
+CARD PLAYED: Player 4 played 7 of Spades.
+CARD PLAYED: Player 1 (You) played 10 of Spades.
+CARD PLAYED: Player 2 played K of Spades.
+CARD PLAYED: Player 3 (Partner) played J of Spades.
+TEAM 2 WINS THE TRICK!
+Trick 2 completed.
+Deal 14, Trick 3
+CARD PLAYED: Player 2 played 8 of Clubs.
+CARD PLAYED: Player 3 (Partner) played J of Clubs.
+CARD PLAYED: Player 4 played Q of Clubs.
+CARD PLAYED: Player 1 (You) played 10 of Clubs.
+TEAM 2 WINS THE TRICK!
+Trick 3 completed.
+Deal 14, Trick 4
+CARD PLAYED: Player 4 played 9 of Hearts.
+CARD PLAYED: Player 1 (You) played K of Hearts.
+CARD PLAYED: Player 2 played 8 of Hearts.
+CARD PLAYED: Player 3 (Partner) played 10 of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 4 completed.
+Deal 14, Trick 5
+CARD PLAYED: Player 1 (You) played 7 of Hearts.
+CARD PLAYED: Player 2 played A of Clubs.
+CARD PLAYED: Player 3 (Partner) played J of Hearts.
+CARD PLAYED: Player 4 played Q of Hearts.
+TEAM 2 WINS THE TRICK!
+Trick 5 completed.
+Deal 14, Trick 6
+CARD PLAYED: Player 2 played 8 of Spades.
+CARD PLAYED: Player 3 (Partner) played 10 of Diamonds.
+CARD PLAYED: Player 4 played Q of Spades.
+CARD PLAYED: Player 1 (You) played 9 of Spades.
+TEAM 2 WINS THE TRICK!
+Trick 6 completed.
+Deal 14, Trick 7
+CARD PLAYED: Player 4 played K of Clubs.
+CARD PLAYED: Player 1 (You) played 9 of Clubs.
+CARD PLAYED: Player 2 played J of Diamonds.
+CARD PLAYED: Player 3 (Partner) played Q of Diamonds.
+TEAM 2 WINS THE TRICK!
+Trick 7 completed.
+Deal 14, Trick 8
+CARD PLAYED: Player 4 played A of Hearts.
+CARD PLAYED: Player 1 (You) played 7 of Clubs.
+CARD PLAYED: Player 2 played A of Spades.
+CARD PLAYED: Player 3 (Partner) played K of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 8 completed.
+Deal result: Team 1:- 2 tricks; Team 2:- 6 tricks.
+Team 2 receives 2 points in the special deal.
+Score: Team 1:- 9 points; Team 2:- 7 points.
+===== Deal 15 =====
+Trump selector: Player 3 (Partner); trump suit: Spades.
+Deal 15, Trick 1
+CARD PLAYED: Player 3 (Partner) played 7 of Diamonds.
+CARD PLAYED: Player 4 played K of Diamonds.
+CARD PLAYED: Player 1 (You) played A of Diamonds.
+CARD PLAYED: Player 2 played 9 of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 1 completed.
+Deal 15, Trick 2
+CARD PLAYED: Player 1 (You) played K of Hearts.
+CARD PLAYED: Player 2 played A of Hearts.
+CARD PLAYED: Player 3 (Partner) played 7 of Spades.
+CARD PLAYED: Player 4 played 7 of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 2 completed.
+Deal 15, Trick 3
+CARD PLAYED: Player 3 (Partner) played 8 of Clubs.
+CARD PLAYED: Player 4 played 10 of Clubs.
+CARD PLAYED: Player 1 (You) played A of Clubs.
+CARD PLAYED: Player 2 played Q of Clubs.
+TEAM 1 WINS THE TRICK!
+Trick 3 completed.
+Deal 15, Trick 4
+CARD PLAYED: Player 1 (You) played 10 of Spades.
+CARD PLAYED: Player 2 played K of Spades.
+CARD PLAYED: Player 3 (Partner) played 9 of Spades.
+CARD PLAYED: Player 4 played A of Spades.
+TEAM 2 WINS THE TRICK!
+Trick 4 completed.
+Deal 15, Trick 5
+CARD PLAYED: Player 4 played 9 of Hearts.
+CARD PLAYED: Player 1 (You) played 8 of Hearts.
+CARD PLAYED: Player 2 played 10 of Hearts.
+CARD PLAYED: Player 3 (Partner) played Q of Spades.
+TEAM 1 WINS THE TRICK!
+Trick 5 completed.
+Deal 15, Trick 6
+CARD PLAYED: Player 3 (Partner) played 9 of Clubs.
+CARD PLAYED: Player 4 played J of Clubs.
+CARD PLAYED: Player 1 (You) played 7 of Clubs.
+CARD PLAYED: Player 2 played 8 of Spades.
+TEAM 2 WINS THE TRICK!
+Trick 6 completed.
+Deal 15, Trick 7
+CARD PLAYED: Player 2 played Q of Diamonds.
+CARD PLAYED: Player 3 (Partner) played 10 of Diamonds.
+CARD PLAYED: Player 4 played J of Spades.
+CARD PLAYED: Player 1 (You) played 8 of Diamonds.
+TEAM 2 WINS THE TRICK!
+Trick 7 completed.
+Deal 15, Trick 8
+CARD PLAYED: Player 4 played K of Clubs.
+CARD PLAYED: Player 1 (You) played J of Hearts.
+CARD PLAYED: Player 2 played Q of Hearts.
+CARD PLAYED: Player 3 (Partner) played J of Diamonds.
+TEAM 2 WINS THE TRICK!
+Trick 8 completed.
+Deal result: Team 1:- 4 tricks; Team 2:- 4 tricks.
+The deal is a draw. Next deal is a special 2-point deal.
+Score: Team 1:- 9 points; Team 2:- 7 points.
+===== Deal 16 =====
+Special deal: winning team receives 2 points.
+Trump selector: Player 4; trump suit: Diamonds.
+Deal 16, Trick 1
+CARD PLAYED: Player 4 played 10 of Spades.
+CARD PLAYED: Player 1 (You) played A of Spades.
+CARD PLAYED: Player 2 played Q of Spades.
+CARD PLAYED: Player 3 (Partner) played 7 of Spades.
+TEAM 1 WINS THE TRICK!
+Trick 1 completed.
+Deal 16, Trick 2
+CARD PLAYED: Player 1 (You) played K of Clubs.
+CARD PLAYED: Player 2 played 9 of Clubs.
+CARD PLAYED: Player 3 (Partner) played 8 of Clubs.
+CARD PLAYED: Player 4 played A of Clubs.
+TEAM 2 WINS THE TRICK!
+Trick 2 completed.
+Deal 16, Trick 3
+CARD PLAYED: Player 4 played 10 of Diamonds.
+CARD PLAYED: Player 1 (You) played J of Spades.
+CARD PLAYED: Player 2 played J of Diamonds.
+CARD PLAYED: Player 3 (Partner) played Q of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 3 completed.
+Deal 16, Trick 4
+CARD PLAYED: Player 3 (Partner) played 7 of Hearts.
+CARD PLAYED: Player 4 played K of Hearts.
+CARD PLAYED: Player 1 (You) played 9 of Hearts.
+CARD PLAYED: Player 2 played J of Hearts.
+TEAM 2 WINS THE TRICK!
+Trick 4 completed.
+Deal 16, Trick 5
+CARD PLAYED: Player 4 played J of Clubs.
+CARD PLAYED: Player 1 (You) played 7 of Clubs.
+CARD PLAYED: Player 2 played Q of Clubs.
+CARD PLAYED: Player 3 (Partner) played 8 of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 5 completed.
+Deal 16, Trick 6
+CARD PLAYED: Player 3 (Partner) played 9 of Spades.
+CARD PLAYED: Player 4 played K of Spades.
+CARD PLAYED: Player 1 (You) played 8 of Spades.
+CARD PLAYED: Player 2 played 7 of Diamonds.
+TEAM 2 WINS THE TRICK!
+Trick 6 completed.
+Deal 16, Trick 7
+CARD PLAYED: Player 2 played 9 of Diamonds.
+CARD PLAYED: Player 3 (Partner) played K of Diamonds.
+CARD PLAYED: Player 4 played A of Diamonds.
+CARD PLAYED: Player 1 (You) played 8 of Hearts.
+TEAM 2 WINS THE TRICK!
+Trick 7 completed.
+Deal 16, Trick 8
+CARD PLAYED: Player 4 played A of Hearts.
+CARD PLAYED: Player 1 (You) played 10 of Clubs.
+CARD PLAYED: Player 2 played Q of Hearts.
+CARD PLAYED: Player 3 (Partner) played 10 of Hearts.
+TEAM 2 WINS THE TRICK!
+Trick 8 completed.
+Deal result: Team 1:- 3 tricks; Team 2:- 5 tricks.
+Team 2 receives 2 points in the special deal.
+Score: Team 1:- 9 points; Team 2:- 9 points.
+===== Deal 17 =====
+Trump selector: Player 1 (You); trump suit: Spades.
+Deal 17, Trick 1
+CARD PLAYED: Player 1 (You) played A of Diamonds.
+CARD PLAYED: Player 2 played 10 of Diamonds.
+CARD PLAYED: Player 3 (Partner) played 8 of Diamonds.
+CARD PLAYED: Player 4 played 9 of Diamonds.
+TEAM 1 WINS THE TRICK!
+Trick 1 completed.
+Deal 17, Trick 2
+CARD PLAYED: Player 1 (You) played A of Spades.
+CARD PLAYED: Player 2 played 9 of Spades.
+CARD PLAYED: Player 3 (Partner) played 8 of Spades.
+CARD PLAYED: Player 4 played 7 of Clubs.
+TEAM 1 WINS THE TRICK!
+Trick 2 completed.
+Deal 17, Trick 3
+CARD PLAYED: Player 1 (You) played K of Diamonds.
+CARD PLAYED: Player 2 played 10 of Spades.
+CARD PLAYED: Player 3 (Partner) played J of Diamonds.
+CARD PLAYED: Player 4 played 9 of Hearts.
+TEAM 2 WINS THE TRICK!
+Trick 3 completed.
+Deal 17, Trick 4
+CARD PLAYED: Player 2 played 7 of Hearts.
+CARD PLAYED: Player 3 (Partner) played 8 of Clubs.
+CARD PLAYED: Player 4 played 10 of Hearts.
+CARD PLAYED: Player 1 (You) played K of Spades.
+TEAM 1 WINS THE TRICK!
+Trick 4 completed.
+Deal 17, Trick 5
+CARD PLAYED: Player 1 (You) played Q of Spades.
+CARD PLAYED: Player 2 played J of Spades.
+CARD PLAYED: Player 3 (Partner) played 10 of Clubs.
+CARD PLAYED: Player 4 played 9 of Clubs.
+TEAM 1 WINS THE TRICK!
+Trick 5 completed.
+Deal 17, Trick 6
+CARD PLAYED: Player 1 (You) played Q of Clubs.
+CARD PLAYED: Player 2 played J of Clubs.
+CARD PLAYED: Player 3 (Partner) played K of Clubs.
+CARD PLAYED: Player 4 played Q of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 6 completed.
+Deal 17, Trick 7
+CARD PLAYED: Player 3 (Partner) played Q of Diamonds.
+CARD PLAYED: Player 4 played K of Hearts.
+CARD PLAYED: Player 1 (You) played 7 of Diamonds.
+CARD PLAYED: Player 2 played 8 of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 7 completed.
+Deal 17, Trick 8
+CARD PLAYED: Player 3 (Partner) played A of Clubs.
+CARD PLAYED: Player 4 played A of Hearts.
+CARD PLAYED: Player 1 (You) played 7 of Spades.
+CARD PLAYED: Player 2 played J of Hearts.
+TEAM 1 WINS THE TRICK!
+Trick 8 completed.
+Deal result: Team 1:- 7 tricks; Team 2:- 1 tricks.
+Team 1 receives 1 point because the trump-selecting team won.
+Score: Team 1:- 10 points; Team 2:- 9 points.
+TEAM 1 WINS THE MATCH!
+Final score: Team 1:- 10 points; Team 2:- 9 points.
