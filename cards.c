@@ -1,0 +1,99 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+#include "cards.h"
+
+const char *rankNames[RANK_COUNT] = {
+    "7", "8", "9", "10", "J", "Q", "K", "A"
+};
+
+const char *suitNames[SUIT_COUNT] = {
+    "Clubs", "Diamonds", "Hearts", "Spades"
+};
+
+const char *playerNames[PLAYER_COUNT] = {
+    "Player 1 (You)", "Player 2", "Player 3 (Partner)", "Player 4"
+};
+
+void initializeDeck(Card deck[]) {
+    int suit;
+    int rank;
+    int index = 0;
+
+    for (suit = 0; suit < SUIT_COUNT; suit++) {
+        for (rank = 0; rank < RANK_COUNT; rank++) {
+            deck[index].rank = rank;
+            deck[index].suit = suit;
+            index++;
+        }
+    }
+}
+
+void shuffleDeck(Card deck[]) {
+    int i;
+
+    for (i = DECK_SIZE - 1; i > 0; i--) {
+        int j = rand() % (i + 1);
+        Card temporary = deck[i];
+        deck[i] = deck[j];
+        deck[j] = temporary;
+    }
+}
+
+void dealCard(Card deck[], int *nextCard, Player *player) {
+    if (*nextCard < DECK_SIZE && player->count < HAND_SIZE) {
+        player->cards[player->count] = deck[*nextCard];
+        player->count++;
+        (*nextCard)++;
+    }
+}
+
+void dealFirstFour(Card deck[], int *nextCard, Player players[]) {
+    int player;
+    int round;
+
+    for (player = 0; player < PLAYER_COUNT; player++) {
+        players[player].count = 0;
+    }
+
+    for (round = 0; round < 4; round++) {
+        for (player = 0; player < PLAYER_COUNT; player++) {
+            dealCard(deck, nextCard, &players[player]);
+        }
+    }
+}
+
+void removeCard(Player *player, int index) {
+    int i;
+
+    if (index < 0 || index >= player->count) {
+        return;
+    }
+
+    for (i = index; i < player->count - 1; i++) {
+        player->cards[i] = player->cards[i + 1];
+    }
+    player->count--;
+}
+
+int playerHasSuit(const Player *player, int suit) {
+    int i;
+
+    for (i = 0; i < player->count; i++) {
+        if (player->cards[i].suit == suit) {
+            return 1;
+        }
+    }
+    return 0;
+}
+
+void displayHand(const Player *player) {
+    int i;
+
+    printf("\nYour cards:\n");
+    for (i = 0; i < player->count; i++) {
+        printf("%d. %s of %s\n", i + 1,
+               rankNames[player->cards[i].rank],
+               suitNames[player->cards[i].suit]);
+    }
+}
