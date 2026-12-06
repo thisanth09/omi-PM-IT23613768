@@ -38,9 +38,10 @@ int selectHumanCard(const Player *player, int ledSuit) {
     int mustFollow = ledSuit != -1 && playerHasSuit(player, ledSuit);
 
     for (;;) {
+        printf("\nYOUR TURN\n");
         displayHand(player);
         if (mustFollow) {
-            printf("You must play a %s card if possible.\n",
+            printf("FOLLOW SUIT: You must play a %s card if possible.\n",
                    suitNames[ledSuit]);
         }
         printf("Choose a card number: ");

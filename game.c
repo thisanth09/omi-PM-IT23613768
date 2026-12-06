@@ -44,12 +44,12 @@ int scoreDeal(int team1Tricks, int team2Tricks, int trumpTeam,
         if (trumpTeam == 1) {
             (*team1Score)++;
         } else {
-            *team2Score += 2;
+            *team1Score += 2;
         }
     } else if (trumpTeam == 2) {
         (*team2Score)++;
     } else {
-        *team1Score += 2;
+        *team2Score += 2;
     }
 
     return 0;
