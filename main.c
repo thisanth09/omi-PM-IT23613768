@@ -27,7 +27,11 @@ int main(void) {
         return 1;
     }
 
-    logAndPrint(logFile, "=== Omi match started ===");
+    logMessage(logFile, "=== Omi match started ===");
+    printf("\n========================================\n");
+    printf("             OMI CARD GAME\n");
+    printf("          Team 1 vs Team 2\n");
+    printf("========================================\n");
 
     while (team1Score < 10 && team2Score < 10) {
         Card deck[DECK_SIZE];
@@ -45,11 +49,21 @@ int main(void) {
         shuffleDeck(deck);
         dealFirstFour(deck, &nextCard, players);
 
-        sprintf(message, "\n===== Deal %d =====", dealNumber);
-        logAndPrint(logFile, message);
+        sprintf(message, "===== Deal %d =====", dealNumber);
+        logMessage(logFile, message);
+        printf("\n\n==================== DEAL %d ====================\n",
+               dealNumber);
+        printf("CURRENT MATCH SCORE\n");
+        printf("Team 1:- %d points\n", team1Score);
+        printf("Team 2:- %d points\n", team2Score);
+        if (specialDeal) {
+            printf("*** SPECIAL DEAL: WINNER RECEIVES 2 POINTS ***\n");
+            logMessage(logFile,
+                       "Special deal: winning team receives 2 points.");
+        }
 
         if (dealNumber == 1) {
-            printf("You select the trump suit for the first deal.\n");
+            printf("Choose the trump suit for the first deal.\n");
             trumpSuit = selectTrumpSuit();
             if (trumpSuit == -1) {
                 logAndPrint(logFile, "Match stopped: no trump selection was entered.");
@@ -64,11 +78,8 @@ int main(void) {
                 fclose(logFile);
                 return 1;
             }
-            printf("You selected trump: %s\n", suitNames[trumpSuit]);
         } else {
             trumpSuit = rand() % SUIT_COUNT;
-            printf("%s selected trump: %s\n",
-                   playerNames[trumpSelector], suitNames[trumpSuit]);
         }
 
         trumpTeam = (trumpSelector == 0 || trumpSelector == 2) ? 1 : 2;
@@ -77,6 +88,7 @@ int main(void) {
         sprintf(message, "Trump selector: %s; trump suit: %s.",
                 playerNames[trumpSelector], suitNames[trumpSuit]);
         logMessage(logFile, message);
+        printf("Trump selector: %s\n", playerNames[trumpSelector]);
         printf("Trump suit: %s\n", suitNames[trumpSuit]);
 
         while (nextCard < DECK_SIZE) {
@@ -98,9 +110,13 @@ int main(void) {
             int ledSuit = -1;
             int position;
 
-            sprintf(message, "\n--- Deal %d, Trick %d ---",
+            sprintf(message, "Deal %d, Trick %d",
                     dealNumber, trick + 1);
-            logAndPrint(logFile, message);
+            logMessage(logFile, message);
+            printf("\n----------------------------------------\n");
+            printf("         DEAL %d - TRICK %d\n",
+                   dealNumber, trick + 1);
+            printf("----------------------------------------\n");
 
             for (position = 0; position < PLAYER_COUNT; position++) {
                 int player = (leadPlayer + position) % PLAYER_COUNT;
@@ -136,7 +152,7 @@ int main(void) {
                 trickCards[position] = playedCard;
                 trickPlayers[position] = player;
 
-                sprintf(message, "%s played %s of %s.",
+                sprintf(message, "CARD PLAYED: %s played %s of %s.",
                         playerNames[player], rankNames[playedCard.rank],
                         suitNames[playedCard.suit]);
                 logAndPrint(logFile, message);
@@ -153,43 +169,81 @@ int main(void) {
                                      ledSuit, trumpSuit);
             if (leadPlayer == 0 || leadPlayer == 2) {
                 team1Tricks++;
-                logAndPrint(logFile, "Team 1 wins the trick.");
+                logAndPrint(logFile, "TEAM 1 WINS THE TRICK!");
             } else {
                 team2Tricks++;
-                logAndPrint(logFile, "Team 2 wins the trick.");
+                logAndPrint(logFile, "TEAM 2 WINS THE TRICK!");
             }
+            sprintf(message, "Trick %d completed.", trick + 1);
+            logAndPrint(logFile, message);
         }
 
-        sprintf(message, "Deal result: Team 1 %d tricks; Team 2 %d tricks.",
+        printf("\n================ DEAL RESULTS ================\n");
+        printf("Team 1:- %d tricks\n", team1Tricks);
+        printf("Team 2:- %d tricks\n", team2Tricks);
+        sprintf(message, "Deal result: Team 1:- %d tricks; Team 2:- %d tricks.",
                 team1Tricks, team2Tricks);
-        logAndPrint(logFile, message);
+        logMessage(logFile, message);
 
         if (scoreDeal(team1Tricks, team2Tricks, trumpTeam, specialDeal,
                       &team1Score, &team2Score)) {
             specialDeal = 1;
-            logAndPrint(logFile,
-                        "The deal is a draw. Next deal is a special 2-point deal.");
+            printf("\nThe deal is a draw. No points are awarded.\n");
+            printf("The next deal is a SPECIAL 2-POINT DEAL.\n");
+            logMessage(logFile,
+                       "The deal is a draw. Next deal is a special 2-point deal.");
         } else {
+            int winningTeam = team1Tricks > team2Tricks ? 1 : 2;
+            printf("\nTEAM %d WINS THE DEAL!\n", winningTeam);
+            if (specialDeal) {
+                printf("Team %d receives 2 points in the special deal.\n",
+                       winningTeam);
+                sprintf(message,
+                        "Team %d receives 2 points in the special deal.",
+                        winningTeam);
+                logMessage(logFile, message);
+            } else if (winningTeam == trumpTeam) {
+                printf("Team %d receives 1 point because the "
+                       "trump-selecting team won.\n", winningTeam);
+                sprintf(message,
+                        "Team %d receives 1 point because the "
+                        "trump-selecting team won.",
+                        winningTeam);
+                logMessage(logFile, message);
+            } else {
+                printf("Team %d receives 2 points because the\n"
+                       "trump-selecting team lost the deal.\n",
+                       winningTeam);
+                sprintf(message,
+                        "Team %d receives 2 points because the "
+                        "trump-selecting team lost the deal.",
+                        winningTeam);
+                logMessage(logFile, message);
+            }
             specialDeal = 0;
         }
 
-        sprintf(message, "Score: Team 1 %d; Team 2 %d.",
+        printf("\n================= MATCH SCORE =================\n");
+        printf("Team 1:- %d points\n", team1Score);
+        printf("Team 2:- %d points\n", team2Score);
+        sprintf(message, "Score: Team 1:- %d points; Team 2:- %d points.",
                 team1Score, team2Score);
-        logAndPrint(logFile, message);
-        printf("\n");
+        logMessage(logFile, message);
 
         trumpSelector = (trumpSelector + 1) % PLAYER_COUNT;
         dealNumber++;
     }
 
+    printf("\n================= MATCH OVER =================\n");
     if (team1Score >= 10) {
-        logAndPrint(logFile, "Final result: Team 1 wins the match.");
+        logAndPrint(logFile, "TEAM 1 WINS THE MATCH!");
     } else {
-        logAndPrint(logFile, "Final result: Team 2 wins the match.");
+        logAndPrint(logFile, "TEAM 2 WINS THE MATCH!");
     }
-    sprintf(finalMessage, "Final score: Team 1 %d; Team 2 %d.",
+    sprintf(finalMessage, "Final score: Team 1:- %d points; Team 2:- %d points.",
             team1Score, team2Score);
-    logAndPrint(logFile, finalMessage);
+    printf("%s\n", finalMessage);
+    logMessage(logFile, finalMessage);
 
     fclose(logFile);
     return 0;

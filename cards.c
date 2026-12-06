@@ -90,9 +90,10 @@ int playerHasSuit(const Player *player, int suit) {
 void displayHand(const Player *player) {
     int i;
 
-    printf("\nYour cards:\n");
+    printf("\nYOUR CARDS\n");
+    printf("-----------\n");
     for (i = 0; i < player->count; i++) {
-        printf("%d. %s of %s\n", i + 1,
+        printf("%2d. %s of %s\n", i + 1,
                rankNames[player->cards[i].rank],
                suitNames[player->cards[i].suit]);
     }
