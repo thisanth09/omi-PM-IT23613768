@@ -11,14 +11,14 @@ FILE *openGameLog(void) {
     return logFile;
 }
 
-void logMessage(FILE *logFile, const char *message) {
+void logMessage(FILE *logFile, const char *message) {  // Log a message to the game log file
     if (logFile != NULL) {
         fprintf(logFile, "%s\n", message);
         fflush(logFile);
     }
 }
 
-int writePartnerCards(const Player *partner) {
+int writePartnerCards(const Player *partner) {  // Write the partner's cards to a file
     FILE *file = fopen("partner_cards.txt", "w");
     int i;
 
@@ -40,7 +40,7 @@ int writePartnerCards(const Player *partner) {
     return 1;
 }
 
-int removePartnerCardFromFile(Card card) {
+int removePartnerCardFromFile(Card card) {  // Remove a card from the partner's cards file after it has been played
     Card cards[HAND_SIZE];
     int count;
     int i;

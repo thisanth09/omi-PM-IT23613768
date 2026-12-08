@@ -10,7 +10,7 @@ static void clearInputLine(void) {
     }
 }
 
-int selectTrumpSuit(void) {
+int selectTrumpSuit(void) {  // Allow the player to select a trump suit
     int choice;
 
     for (;;) {
@@ -33,7 +33,7 @@ int selectTrumpSuit(void) {
     }
 }
 
-int selectHumanCard(const Player *player, int ledSuit) {
+int selectHumanCard(const Player *player, int ledSuit) { // Allow the player to select a card to play
     int choice;
     int mustFollow = ledSuit != -1 && playerHasSuit(player, ledSuit);
 
@@ -67,24 +67,24 @@ int selectHumanCard(const Player *player, int ledSuit) {
 }
 
 static int cardBeats(Card candidate, Card current,
-                     int ledSuit, int trumpSuit) {
-    if (candidate.suit == trumpSuit && current.suit != trumpSuit) {
+                     int ledSuit, int trumpSuit) {   //Checks which card is stronger
+    if (candidate.suit == trumpSuit && current.suit != trumpSuit) {  //Trump card
         return 1;
     }
     if (candidate.suit == current.suit &&
-        candidate.rank > current.rank) {
+        candidate.rank > current.rank) {  // Higher card of the same suit
         return 1;
     }
     if (candidate.suit == ledSuit &&
         current.suit != ledSuit &&
-        current.suit != trumpSuit) {
+        current.suit != trumpSuit) {  //Led suit
         return 1;
     }
     return 0;
 }
 
 static int currentWinningIndex(const Card trickCards[], int trickCount,
-                               int ledSuit, int trumpSuit) {
+                               int ledSuit, int trumpSuit) {      //Finds the current winning card
     int winner = 0;
     int i;
 
@@ -101,15 +101,15 @@ static int selectComputerCard(const Player *player, int ledSuit,
                               const Card trickCards[],
                               const int trickPlayers[], int trickCount,
                               int trumpSuit, int computerTeam,
-                              int preserveWinningLead) {
-    int valid[HAND_SIZE];
+                              int preserveWinningLead) {  // Main computer strategy
+    int valid[HAND_SIZE]; 
     int validCount = 0;
     int i;
     int teamCurrentlyWinning = 0;
     int bestWinningCard = -1;
     int bestWinningRank = RANK_COUNT + 1;
 
-    if (player->count == 0) {
+    if (player->count == 0) {  //Check whether the player has cards
         return -1;
     }
 
@@ -174,14 +174,14 @@ static int selectComputerCard(const Player *player, int ledSuit,
 
 int selectPartnerCard(const Player *player, int ledSuit,
                       const Card trickCards[], const int trickPlayers[],
-                      int trickCount, int trumpSuit) {
+                      int trickCount, int trumpSuit) {   // Select a card for the partner to play
     return selectComputerCard(player, ledSuit, trickCards, trickPlayers,
                               trickCount, trumpSuit, 1, 1);
 }
 
 int selectOpponentCard(const Player *player, int ledSuit,
                        const Card trickCards[], const int trickPlayers[],
-                       int trickCount, int trumpSuit) {
+                       int trickCount, int trumpSuit) {  // Select a card for the opponent to play
     return selectComputerCard(player, ledSuit, trickCards, trickPlayers,
                               trickCount, trumpSuit, 2, 0);
 }
