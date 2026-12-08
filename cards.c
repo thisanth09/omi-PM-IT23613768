@@ -66,20 +66,20 @@ void dealFirstFour(Card deck[], int *nextCard, Player players[]) { // give 4 car
 void removeCard(Player *player, int index) {  // remove card from player hand
     int i;
 
-    if (index < 0 || index >= player->count) {
+    if (index < 0 || index >= player->count) {  //Checks the card position
         return;
     }
 
-    for (i = index; i < player->count - 1; i++) {
+    for (i = index; i < player->count - 1; i++) { //Moves the remaining cards
         player->cards[i] = player->cards[i + 1];
     }
     player->count--;
 }
 
-int playerHasSuit(const Player *player, int suit) {
+int playerHasSuit(const Player *player, int suit) {  // Check if player has a card of the specified suit
     int i;
 
-    for (i = 0; i < player->count; i++) {
+    for (i = 0; i < player->count; i++) {  // Check each card in the player's hand
         if (player->cards[i].suit == suit) {
             return 1;
         }
@@ -87,12 +87,12 @@ int playerHasSuit(const Player *player, int suit) {
     return 0;
 }
 
-void displayHand(const Player *player) {
+void displayHand(const Player *player) {  // Display the player's hand
     int i;
 
     printf("\nYOUR CARDS\n");
     printf("-----------\n");
-    for (i = 0; i < player->count; i++) {
+    for (i = 0; i < player->count; i++) {  // Display each card in the player's hand
         printf("%2d. %s of %s\n", i + 1,
                rankNames[player->cards[i].rank],
                suitNames[player->cards[i].suit]);
