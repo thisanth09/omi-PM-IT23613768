@@ -51,3 +51,11 @@ The file is read and rewritten when Player 3 plays a card.
 ## Logging
 
 The game records trump selection, card plays, trick winners, deal results, score updates and the final match result in `game_log.txt`.
+
+
+
+##  Ubuntu terminal 
+cd /mnt/d/y1/s1/pm/new/assessmant/Omi_Game
+
+gcc main.c cards.c game.c computer.c file.c -o omi_game
+./omi_game

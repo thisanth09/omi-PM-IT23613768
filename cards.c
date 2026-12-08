@@ -15,7 +15,7 @@ const char *playerNames[PLAYER_COUNT] = {
     "Player 1 (You)", "Player 2", "Player 3 (Partner)", "Player 4"
 };
 
-void initializeDeck(Card deck[]) {
+void initializeDeck(Card deck[]) {  //create cards
     int suit;
     int rank;
     int index = 0;
@@ -29,7 +29,7 @@ void initializeDeck(Card deck[]) {
     }
 }
 
-void shuffleDeck(Card deck[]) {
+void shuffleDeck(Card deck[]) {  // change cards location
     int i;
 
     for (i = DECK_SIZE - 1; i > 0; i--) {
@@ -40,7 +40,7 @@ void shuffleDeck(Card deck[]) {
     }
 }
 
-void dealCard(Card deck[], int *nextCard, Player *player) {
+void dealCard(Card deck[], int *nextCard, Player *player) {   // give card to player
     if (*nextCard < DECK_SIZE && player->count < HAND_SIZE) {
         player->cards[player->count] = deck[*nextCard];
         player->count++;
@@ -48,22 +48,22 @@ void dealCard(Card deck[], int *nextCard, Player *player) {
     }
 }
 
-void dealFirstFour(Card deck[], int *nextCard, Player players[]) {
+void dealFirstFour(Card deck[], int *nextCard, Player players[]) { // give 4 cards to each player
     int player;
     int round;
 
-    for (player = 0; player < PLAYER_COUNT; player++) {
+    for (player = 0; player < PLAYER_COUNT; player++) {  // zero cards for each player
         players[player].count = 0;
     }
 
-    for (round = 0; round < 4; round++) {
-        for (player = 0; player < PLAYER_COUNT; player++) {
+    for (round = 0; round < 4; round++) {     // 4 rounds of dealing
+        for (player = 0; player < PLAYER_COUNT; player++) {   // each player gets a card
             dealCard(deck, nextCard, &players[player]);
         }
     }
 }
 
-void removeCard(Player *player, int index) {
+void removeCard(Player *player, int index) {  // remove card from player hand
     int i;
 
     if (index < 0 || index >= player->count) {

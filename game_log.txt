@@ -2081,3 +2081,7 @@ Team 1 receives 1 point because the trump-selecting team won.
 Score: Team 1:- 10 points; Team 2:- 9 points.
 TEAM 1 WINS THE MATCH!
 Final score: Team 1:- 10 points; Team 2:- 9 points.
+=== Omi match started ===
+===== Deal 1 =====
+=== Omi match started ===
+===== Deal 1 =====
