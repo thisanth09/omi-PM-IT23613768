@@ -101,7 +101,7 @@ static int selectComputerCard(const Player *player, int ledSuit,
                               const Card trickCards[],
                               const int trickPlayers[], int trickCount,
                               int trumpSuit, int computerTeam,
-                              int preserveWinningLead) {  // Main computer strategy
+                              int preserveWinningLead) {               // Main computer strategy
     int valid[HAND_SIZE]; 
     int validCount = 0;
     int i;
@@ -109,7 +109,7 @@ static int selectComputerCard(const Player *player, int ledSuit,
     int bestWinningCard = -1;
     int bestWinningRank = RANK_COUNT + 1;
 
-    if (player->count == 0) {  //Check whether the player has cards
+    if (player->count == 0) {                          //Check whether the player has cards
         return -1;
     }
 
